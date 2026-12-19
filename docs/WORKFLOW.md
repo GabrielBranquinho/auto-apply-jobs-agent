@@ -1,10 +1,10 @@
 # Workflow — one check, start to report
 
-This is the order one Apply or Pass check actually happens in. The rule set is [SKILL.md](../SKILL.md); this file is the timeline, so you can see where a decision is made and what evidence it leaves.
+This is the order one auto-apply check actually happens in. The rule set is [SKILL.md](../SKILL.md); this file is the timeline, so you can see where a decision is made and what evidence it leaves.
 
 ## Before the first check
 
-1. **Adaptation interview** — ten questions, one at a time ([SKILL.md](../SKILL.md#adaptation-interview-mandatory-before-starting)). Answers become the configuration sheet ([CONFIG.example.yaml](../CONFIG.example.yaml)).
+1. **Adaptation interview** — ten questions, one at a time ([SKILL.md](../SKILL.md#adaptation-interview-mandatory-before-starting)). For sources, the agent presents the skill's platform catalog (Brazil and international) and the owner only marks which ones to use and in which order — never asked to name platforms from zero; account/registered-resume status and edit permission are recorded per chosen source. Answers become the configuration sheet ([CONFIG.example.yaml](../CONFIG.example.yaml)).
 2. **Owner confirms the sheet.** Nothing is searched before this. An unanswered field stays empty and becomes an exact question when a posting needs it.
 3. **Approval mode set.** First run supervised, always.
 

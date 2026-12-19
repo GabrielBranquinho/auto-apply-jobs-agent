@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply or Pass — binary gate evaluator and deduplicator.
+"""Auto Apply Jobs Agent — binary gate evaluator and deduplicator.
 
 The decision rule of the method as inspectable code: a posting is applied
 to only when every binary gate passes. A score, if present, is reading

@@ -9,7 +9,7 @@ A fictional person who works in customer service and stock defines:
 - Accepted roles: "warehouse assistant", "store attendant". Refused: anything driving.
 - Salary floor: 1,800 (currency units). Unstated salary does not block.
 - One city, no relocation. Absolute disqualifier: requiring a driver's license, which they don't have.
-- Three sources, in this order: board A, board B, and the talent community of the fictional Example Omega Inc., where they are registered and receive job alerts by email. Official alert domain registered in the interview.
+- Three sources, in this order: board A, board B, and the talent community of the fictional Example Omega Inc., where they are registered and receive job alerts by email. Official alert domain registered in the interview. (In a real setup the boards are not invented names: the agent presents the skill's platform catalog for the person's country and field, and the person marks which platforms to use — here they stay fictional "board A/B" so the example carries nobody's real configuration.)
 - Approval mode: this is not the first run; the method was approved supervised on real data, so all-gates-passed applications go out automatically. Unknown data still stops and asks.
 
 ## The check

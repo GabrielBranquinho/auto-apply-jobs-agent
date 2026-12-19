@@ -17,5 +17,5 @@ A check is done when every line below is true. Not most of them.
 
 First run additionally:
 
-- [ ] Adaptation interview completed and configuration sheet confirmed by the owner.
+- [ ] Adaptation interview completed and configuration sheet confirmed by the owner — sources chosen from the catalog the agent presented (never named from zero by the owner), with order, account/registered-resume status and edit permission recorded per source.
 - [ ] Full decision list shown and approved before any submission.

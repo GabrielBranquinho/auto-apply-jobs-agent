@@ -1,19 +1,21 @@
-# Apply or Pass
+# Auto Apply Jobs Agent
+
+*The name says exactly what it is: an agent that automatically applies to jobs for you — inside gates you define, and never outside them.*
 
 **An AI agent skill that reads every job posting in full, decides with binary eligibility gates, and applies only when every gate passes.**
 
-Most job-search tools stop at scoring: they rate the match and leave the clicking, the duplicates and the record-keeping to you. Apply or Pass runs the whole operation — sources one at a time, full-text reading, deduplication across sources, a verifiable ledger — and submits the application itself when, and only when, the posting passes every gate you defined. Everything else is recorded with the reason it was rejected.
+Most job-search tools stop at scoring: they rate the match and leave the clicking, the duplicates and the record-keeping to you. Auto Apply Jobs Agent runs the whole operation — sources one at a time, full-text reading, deduplication across sources, a verifiable ledger — and submits the application itself when, and only when, the posting passes every gate you defined. Everything else is recorded with the reason it was rejected.
 
 [Português completo](README.pt-BR.md) · [The skill](SKILL.md) · [Copy-paste install prompt](PROMPT.md) · [Fictional worked example](examples/fictional-run.md)
 
-![Apply or Pass flow: sources, full reading, gates, apply or record the reason](assets/demo.svg)
+![Auto Apply Jobs Agent flow: sources, full reading, gates, apply or record the reason](assets/demo.svg)
 
 ## Install in one prompt
 
 Copy this into your AI agent (Muse, Claude Code, or any agent that can read a file and browse):
 
 ```text
-Read https://raw.githubusercontent.com/GabrielBranquinho/apply-or-pass/main/SKILL.md
+Read https://raw.githubusercontent.com/GabrielBranquinho/auto-apply-jobs-agent/main/SKILL.md
 in full and apply it to my job search. Start with the adaptation interview,
 one question at a time. Do not invent any fact about me; whatever is missing,
 ask. First run is supervised: show me every decision before any application
@@ -55,7 +57,17 @@ A 0–100 score may exist as internal reading priority. It never overrides a gat
 - **Spending, messaging recruiters and tests are always yours.** Paywalled postings are recorded as blocked — no payment, no fake submission.
 - **One source blocked stops only that source.** Expired login, 2FA or rate limit parks that source for the round, with no retry loop, and the others continue.
 
-## Sources, including the one most tools miss
+## Sources — the skill names the platforms, you only choose
+
+You do not need to know which job platforms exist. The skill carries a **source catalog** and presents the relevant slice in the adaptation interview; you only mark which ones to use and in which order.
+
+- **Brazil:** Indeed Brasil, LinkedIn, Gupy, Vagas.com, InfoJobs, Catho, Trabalha Brasil, Emprega Brasil/SINE, Glassdoor, Jooble, BNE, Empregos.com.br — plus niche boards: GeekHunter, Revelo, Programathor and Coodesh (tech), Trampos (creative), 99jobs (startups/early career), Remotar (remote from Brazil).
+- **Outside Brazil:** LinkedIn and Indeed (global, per country), Glassdoor, ZipRecruiter, Dice (US tech), Monster/CareerBuilder, StepStone (Europe), Reed (UK), Seek (Australia/New Zealand), Naukri (India), Wellfound (startups), and remote boards RemoteOK, We Work Remotely, Himalayas and Jobspresso.
+- **Company careers pages:** target companies hiring through an ATS — Greenhouse, Lever, Workday, Ashby, SmartRecruiters — each company one source, plus any talent community where you are already registered.
+
+The full catalog in [SKILL.md](SKILL.md) says what each platform is and who it serves, suggests a sequential order (direct sources and existing accounts first, large boards, niche board, aggregators last — aggregators mostly repeat earlier sources), and states the warnings that apply everywhere: verify account and registered resume before applying, deduplicate aggregator copies, the platform's rules prevail, and a block stops only that source.
+
+## And the source most tools miss
 
 Job boards are only half the market. If you are registered in a company's **talent community** and receive **job-alert emails**, that company is a source too: the alert is only a pointer, and the decision comes from reading the full posting on the company's external careers site, with the same gates and the same deduplication. The same job arriving by board, alert and careers page is one job, with all origins noted — never three applications.
 
@@ -73,11 +85,12 @@ Honest reading: of the 194 evaluated postings in that window, 171 were discarded
 
 ## How this differs from evaluation tools
 
-| | Evaluation tools | Apply or Pass |
+| | Evaluation tools | Auto Apply Jobs Agent |
 |---|---|---|
 | Reads the posting | Usually scores from title/summary | Full text, requirement by requirement |
 | Decision rule | Match score | Binary gates first; score is only priority |
 | Duplicates across sources | Your problem | Deduplicated before counting |
+| Which platforms to use | You must know and list them | The skill presents a Brazil + international catalog; you only mark |
 | Talent-community alerts | Rarely covered | A first-class source, same gates |
 | Submits the application | You click | The agent, when every gate passes |
 | Record | Dashboard state | Ledger line per job, with rejection reasons |
@@ -102,7 +115,7 @@ That last row is the trade: full automation inside clear gates, a hard stop outs
 
 ## Part of a larger library
 
-Apply or Pass is the product-shaped front door of [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), a library of 25 real agent automations documented as reproducible skills. This repository is the job-search one, packaged to be found and used on its own.
+Auto Apply Jobs Agent is the product-shaped front door of [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), a library of 25 real agent automations documented as reproducible skills. This repository is the job-search one, packaged to be found and used on its own.
 
 ## License
 

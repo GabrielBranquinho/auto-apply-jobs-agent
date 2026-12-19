@@ -1,4 +1,4 @@
-# Apply or Pass — example configuration / configuração de exemplo
+# Auto Apply Jobs Agent — example configuration / configuração de exemplo
 # Copy this file, replace every <...> with your value, and confirm the sheet
 # with the agent before the first run. An empty field is a question later,
 # never a guessed default. No credential ever goes in this file.
@@ -6,11 +6,54 @@
 # antes da primeira rodada. Campo vazio vira pergunta depois, nunca chute.
 # Nenhuma credencial entra neste arquivo.
 
-# Sources in the exact order they are processed, one at a time.
-# Fontes na ordem exata de processamento, uma por vez.
+# Country/region selects the slice of the skill's source catalog that the
+# interview presents. You never list platforms from zero: the agent shows
+# the catalog, you mark which ones to use.
+# País/região seleciona o recorte do catálogo de fontes da skill que a
+# entrevista apresenta. Você nunca lista plataformas do zero: o agente
+# mostra o catálogo, você marca quais usar.
+country_or_region: "<Brazil / country / remote-global>"
+
+# Catalog the interview presents (what each platform is and who it serves:
+# SKILL.md / SKILL.pt-BR.md, Source catalog section).
+# Catálogo que a entrevista apresenta (o que cada plataforma é e para quem
+# serve: SKILL.md / SKILL.pt-BR.md, seção Catálogo de fontes).
+#   Brazil/Brasil: Indeed Brasil, LinkedIn, Gupy, Vagas.com, InfoJobs,
+#     Catho, Trabalha Brasil, Emprega Brasil/SINE, Glassdoor, Jooble, BNE,
+#     Empregos.com.br; niches/nichos: GeekHunter, Revelo, Programathor,
+#     Coodesh (tech), Trampos (creative/criativo), 99jobs
+#     (startups/early career), Remotar (remote from Brazil/remoto do Brasil).
+#   Outside/fora: LinkedIn, Indeed (per country/por país), Glassdoor,
+#     ZipRecruiter, Dice, Monster, CareerBuilder, StepStone, Reed, Seek,
+#     Naukri, Wellfound, RemoteOK, We Work Remotely, Himalayas, Jobspresso.
+#   Company careers pages via ATS / páginas de carreiras via ATS:
+#     Greenhouse, Lever, Workday, Ashby, SmartRecruiters — plus talent
+#     communities below. / mais as comunidades de talentos abaixo.
+#
+# Suggested order: direct sources/existing accounts, large boards, niche
+# board, aggregators last (they mostly duplicate earlier sources).
+# Ordem sugerida: fontes diretas/contas existentes, grandes portais,
+# portal de nicho, agregadores por último (duplicam as fontes anteriores).
+#
+# Chosen sources in the exact order they are processed, one at a time.
+# Fontes escolhidas na ordem exata de processamento, uma por vez.
 boards_in_order:
-  - "<job board A>"
-  - "<job board B>"
+  - "<platform chosen from the catalog>"
+  - "<next platform>"
+
+# Per chosen source: does an account and a registered resume/profile
+# already exist, and may the agent edit that profile? Verify before the
+# first application — on several boards the registered profile is the
+# resume the recruiter sees. When in doubt: profile_editable false.
+# Por fonte escolhida: já existe conta e currículo/perfil cadastrado, e o
+# agente pode alterar esse perfil? Verificar antes da primeira
+# candidatura — em vários portais o perfil cadastrado é o currículo que o
+# recrutador vê. Na dúvida: profile_editable false.
+source_accounts:
+  "<platform>":
+    account_registered: false
+    resume_registered: false
+    profile_editable: false
 
 # Companies where you are registered in a talent community and receive
 # job-alert emails. The alert is only a pointer; the decision is read from

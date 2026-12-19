@@ -8,7 +8,7 @@ The method organizes coverage and decisions; companies decide hiring. Concrete c
 
 ## Coverage is only the configured, accessible sources
 
-A posting behind a subscription is recorded as blocked; pretending it was submitted would falsify the ledger. A talent community only covers what the company publishes to external candidates: an alert never sent and a role never posted on the external careers site are not seen. Mitigation: configure every source you actually have access to, and read the per-source report — a source that silently returns zero for weeks is visible there.
+A posting behind a subscription is recorded as blocked; pretending it was submitted would falsify the ledger. A talent community only covers what the company publishes to external candidates: an alert never sent and a role never posted on the external careers site are not seen. Mitigation: configure every source you actually have access to, and read the per-source report — a source that silently returns zero for weeks is visible there. The skill's platform catalog (Brazil and international) is a starting menu for that choice, not a guarantee: a listed platform may be unavailable in your country, change its rules, or forbid automated submission, in which case that source runs supervised (agent prepares, you click) or is parked — the platform's rules prevail over this method, always.
 
 ## Full reading is slower than scoring — on purpose
 

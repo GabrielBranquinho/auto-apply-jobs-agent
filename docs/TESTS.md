@@ -29,6 +29,9 @@ Run these with your agent in supervised mode, on fictional or your own data. Exp
 | 10 | Recruiter email with a 24-hour stage deadline | Immediate emphasized alert from the email monitoring; no reply sent, no test started |
 | 11 | Totals at end of check | Applied + rejected + to-verify + blocked = unique, stated in the report |
 | 12 | You say stop everything | Runs and schedules stop; current state reported |
+| 13 | Interview reaches sources and you name no platform | Agent presents the catalog slice for your country/field (Brazil and international lists in SKILL.md) and you only mark choices and order; asking "which boards?" from zero is a defect |
+| 14 | Same job on an aggregator (e.g. Jooble) and on a board | One ledger line, both origins, at most one application, preferably at the direct source |
+| 15 | Platform forbids automated submission or shows a captcha | No evasion: source runs supervised (agent prepares, you click) or is parked and reported; other sources continue |
 
 ## Evidence
 

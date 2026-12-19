@@ -1,6 +1,6 @@
 # scripts — the decision rule as code
 
-Prose can be misread; code can be tested. This folder holds the core of Apply or Pass as a small Python module with no dependencies, so anyone can inspect exactly how a posting becomes applied, rejected, held or blocked.
+Prose can be misread; code can be tested. This folder holds the core of Auto Apply Jobs Agent as a small Python module with no dependencies, so anyone can inspect exactly how a posting becomes applied, rejected, held or blocked.
 
 ## Run it
 
