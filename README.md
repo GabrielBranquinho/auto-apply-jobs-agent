@@ -115,7 +115,7 @@ That last row is the trade: full automation inside clear gates, a hard stop outs
 
 ## Part of a larger library
 
-Auto Apply Jobs Agent is the product-shaped front door of [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), a library of 25 real agent automations documented as reproducible skills. This repository is the job-search one, packaged to be found and used on its own.
+Auto Apply Jobs Agent is the product-shaped front door of [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), a library of 24 active agent automations (plus 1 bridge folder) documented as reproducible skills. This repository is the job-search one, packaged to be found and used on its own.
 
 ## License
 

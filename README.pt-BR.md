@@ -117,7 +117,7 @@ README e SKILL têm versão completa em português; os documentos de apoio abaix
 
 ## Parte de uma biblioteca maior
 
-O Auto Apply Jobs Agent é a porta de entrada em formato de produto do [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), biblioteca com 25 automações reais de agentes documentadas como skills reproduzíveis. Este repositório é a de busca de emprego, embalada para ser encontrada e usada sozinha.
+O Auto Apply Jobs Agent é a porta de entrada em formato de produto do [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), biblioteca com 24 automações ativas de agentes (mais 1 pasta-ponte) documentadas como skills reproduzíveis. Este repositório é a de busca de emprego, embalada para ser encontrada e usada sozinha.
 
 ## Licença
 
