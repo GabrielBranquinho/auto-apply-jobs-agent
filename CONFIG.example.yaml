@@ -1,0 +1,75 @@
+# Apply or Pass — example configuration / configuração de exemplo
+# Copy this file, replace every <...> with your value, and confirm the sheet
+# with the agent before the first run. An empty field is a question later,
+# never a guessed default. No credential ever goes in this file.
+# Copie, troque cada <...> pelo seu valor e confirme a ficha com o agente
+# antes da primeira rodada. Campo vazio vira pergunta depois, nunca chute.
+# Nenhuma credencial entra neste arquivo.
+
+# Sources in the exact order they are processed, one at a time.
+# Fontes na ordem exata de processamento, uma por vez.
+boards_in_order:
+  - "<job board A>"
+  - "<job board B>"
+
+# Companies where you are registered in a talent community and receive
+# job-alert emails. The alert is only a pointer; the decision is read from
+# the full posting on the external careers site. Register the OFFICIAL
+# alert-sender domain: a divergent domain is recorded as suspicious and its
+# link is never clicked.
+# Empresas onde você é cadastrado em comunidade de talentos e recebe
+# alertas. O alerta é só ponteiro; a decisão sai do anúncio completo no
+# site externo de carreiras. Registre o domínio OFICIAL dos alertas:
+# domínio divergente é registrado como suspeito e o link nunca é clicado.
+talent_communities:
+  - company: "<company where you are registered>"
+    careers_site: "<official external careers url>"
+    alert_domain: "<official alert sender domain>"
+    position_in_order: null        # e.g. 3 = third source overall
+    external_profile_editable: false  # false = never edit that profile
+
+# Binary gates. A posting that fails any gate is rejected with the reason,
+# whatever its score. / Portões binários: reprovou em um, está fora com
+# motivo registrado, qualquer que seja a nota.
+accepted_roles:
+  - "<role you accept today>"
+refused_roles:
+  - "<role you always refuse>"
+salary_floor: null                 # minimum stated salary; null = unset
+unstated_salary_blocks: false      # true only if you decide so
+city_and_radius: "<city and acceptable area>"
+relocate: false                    # only true if you truly accept
+travel: false
+disqualifiers:
+  - "<absolute disqualifier, e.g. a license you do not have>"
+
+# Resume versions by kind of role. The agent picks by role, never invents
+# content, and verifies the registered profile before applying through a
+# source that uses one.
+# Versões de currículo por tipo de vaga. O agente escolhe pela função,
+# nunca inventa conteúdo e verifica o perfil cadastrado antes de candidatar.
+resumes:
+  "<resume name>": "<kind of role it serves>"
+
+# Profiles the agent may edit vs. never touch. When in doubt: never touch.
+# Perfis que o agente pode alterar x nunca tocar. Na dúvida: nunca tocar.
+editable_profiles: []
+untouchable_profiles: []
+
+# Cadence and reporting. Recruiter-email monitoring runs on its own, faster
+# cadence so stage deadlines do not expire between triage checks.
+# Cadência e avisos. E-mail de recrutador tem cadência própria, mais
+# rápida, para prazo de etapa não vencer entre triagens.
+check_frequency: "6h"
+recruiter_email_check: "2h"
+daily_consolidation: "20:00"
+notification_channel: "<where reports go>"
+
+# Approval mode. First run is always supervised. After you approve the
+# method on your real data, applications inside the gates may automate;
+# spending, recruiter messages, tests and unknown data always stop and ask.
+# Modo de aprovação. Primeira rodada sempre supervisionada. Depois de
+# aprovar o método nos seus dados reais, candidatura dentro dos portões
+# pode automatizar; gasto, mensagem a recrutador, teste e dado
+# desconhecido sempre param e perguntam.
+approval_mode: "supervised_first_run"
