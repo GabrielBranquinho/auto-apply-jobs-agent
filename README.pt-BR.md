@@ -119,6 +119,16 @@ README e SKILL têm versão completa em português; os documentos de apoio abaix
 
 O Auto Apply Jobs Agent é a porta de entrada em formato de produto do [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), biblioteca com 24 automações ativas de agentes (mais 1 pasta-ponte) documentadas como skills reproduzíveis. Este repositório é a de busca de emprego, embalada para ser encontrada e usada sozinha.
 
+## Instalação assistida (opcional, paga)
+
+Este material é gratuito e aberto: quem quiser pode instalar sozinho pelo prompt acima, sem pagar nada. A parte que costuma travar quem não mexe com isso todo dia não é a automação em si, é a montagem inicial: criar conta nos portais, confirmar e-mail, preparar o currículo para os sistemas de triagem e deixar a primeira varredura rodando. Para quem prefere não gastar horas nisso, o autor oferece a **instalação assistida presencial** em Santa Cruz, Campo Grande e na Zona Oeste do Rio de Janeiro, ou por **videochamada guiada** para quem está longe.
+
+O que a instalação inclui, sempre no Muse da própria pessoa e na conta dela: currículo preparado e aprovado antes da primeira candidatura; cadastro guiado nos portais de vagas combinados; varredura inicial das vagas publicadas nos últimos 30 dias em todas as fontes; checagem automática de 6 em 6 horas depois disso, com leitura completa de cada anúncio e candidatura só nas vagas que passarem em todos os critérios combinados; avisos no WhatsApp da pessoa a cada checagem. Preço fechado de **R$ 200**, metade ao agendar e metade quando estiver rodando, como instalação de internet: o material é aberto, a montagem é o serviço.
+
+O que não se promete: emprego, entrevista ou resposta de recrutador. Quem contrata é a empresa; o que se entrega é a automação instalada, configurada e funcionando, com registro conferível do que foi enviado em seu nome. Privacidade: suas senhas quem digita é só você, na sua conta; ninguém pede sua senha, seu CPF ou dado sensível, e nada seu entra em repositório público.
+
+Para pedir a instalação, preencha o [formulário de pedido](https://docs.google.com/forms/d/e/1FAIpQLScbCjWa_DVqEIBafnHBY-TnWZ09UYUzYdCi786YPjpbmPSCHA/viewform) (nome, cidade e bairro, função que procura e seu WhatsApp para retorno) ou chame pelo [LinkedIn](https://www.linkedin.com/in/gabriel-angelo-branquinho/). Quem preferir fazer sozinho continua com o material completo e gratuito deste repositório, sem diferença de conteúdo.
+
 ## Licença
 
 MIT — veja [`LICENSE`](LICENSE). Use, adapte, publique a sua versão.

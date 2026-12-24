@@ -117,6 +117,10 @@ That last row is the trade: full automation inside clear gates, a hard stop outs
 
 Auto Apply Jobs Agent is the product-shaped front door of [projetos-muse](https://github.com/GabrielBranquinho/projetos-muse), a library of 24 active agent automations (plus 1 bridge folder) documented as reproducible skills. This repository is the job-search one, packaged to be found and used on its own.
 
+## Assisted setup (optional, paid, Brazil)
+
+This material is free and open: anyone can install it alone with the prompt above, at no cost. For people in Rio de Janeiro, Brazil, who would rather not spend hours on account creation, email confirmation and initial configuration, the author offers an **assisted in-person setup** (Santa Cruz, Campo Grande and West Zone of Rio), or a guided video call for those farther away, always inside the person's own Muse and account. It includes an ATS-ready résumé approved before the first application, guided job-board registration, an initial 30-day sweep across all sources, automatic checks every 6 hours after that, and WhatsApp notices. Flat price: **R$ 200**, half when scheduling and half once it is running. No job, interview or recruiter reply is promised; what is delivered is the automation installed, configured and working, with a verifiable record. Your passwords are typed only by you; nobody asks for your password or sensitive data. Request it through the [setup form](https://docs.google.com/forms/d/e/1FAIpQLScbCjWa_DVqEIBafnHBY-TnWZ09UYUzYdCi786YPjpbmPSCHA/viewform) (in Portuguese) or [LinkedIn](https://www.linkedin.com/in/gabriel-angelo-branquinho/). Installing it yourself remains fully free, with no difference in content.
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE). Use it, adapt it, ship your version.
